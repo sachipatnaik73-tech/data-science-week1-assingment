@@ -1,0 +1,15 @@
+KPI,Value,Meaning
+Total Revenue,"₹4,27,75,519",Value of all completed (Delivered) sales after discount
+Total Orders Placed,"13,725",Valid order IDs of any status
+Completed Orders,"11,943",Order IDs with status Delivered
+Average Order Value,"₹3,582",Total revenue / completed orders
+Total Units Sold,"17,429",Sum of quantity on completed order lines
+Top-Selling Category,Electronics (64.5% of revenue),Category with the highest sales contribution
+Best Revenue-Generating Product,Air 14 Student Laptop (₹52.78 L),Product with the highest revenue
+Most Units Sold (product),Stretch Leggings Pack of 2 (652 units),Product with the highest demand
+Revenue Realization,87.4%,Completed revenue / value of all placed order lines
+Cancellation Rate,5.4%,Cancelled orders / orders placed
+Return Rate,5.5%,Returned orders / orders placed
+Active Customers,"6,752",Customers with at least one completed order
+Average Rating,3.91 / 5,Mean of ratings left on completed orders
+Average Delivery Time,5.1 days,"Order date to delivery date, completed orders with valid dates"

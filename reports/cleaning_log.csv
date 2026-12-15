@@ -1,0 +1,70 @@
+step,issue,count,action,justification
+3.1,Cells with extra spaces,2058,trimmed and collapsed,Spaces carry no meaning but break grouping and matching.
+3.2a,Identifiers in lower case,79,converted to upper case,e.g. 'ord-2025-000123' and 'ORD-2025-000123' are the same order.
+3.2b,category: inconsistent labels,1448,mapped to standard labels,Category totals would be split across spellings otherwise.
+3.2b,payment_mode: inconsistent labels,1798,mapped to standard labels,'CC' and 'Credit Card' are the same payment method.
+3.2b,delivery_status: inconsistent labels,1438,mapped to standard labels,Includes typos such as 'Deliverd' and the US/UK spelling 'Canceled'.
+3.2b,shipping_mode: inconsistent labels,1135,mapped to standard labels,One label per shipping option.
+3.2b,order_channel: inconsistent labels,1206,mapped to standard labels,One label per sales channel.
+3.2b,customer_gender: inconsistent labels,1704,mapped to standard labels,M/F abbreviations expanded to match the full labels.
+3.2c,city: spelling / case variants,1390,replaced by the most common spelling,"Old and new city names (Bangalore/Bengaluru, Gurgaon/Gurugram ...) must count as one city."
+3.2c,state: spelling / case variants,682,replaced by the most common spelling,Same value typed in different case.
+3.2c,region: spelling / case variants,455,replaced by the most common spelling,Same value typed in different case.
+3.2c,customer_segment: spelling / case variants,598,replaced by the most common spelling,Same value typed in different case.
+3.2c,sub_category: spelling / case variants,572,replaced by the most common spelling,Same value typed in different case.
+3.2c,brand: spelling / case variants,548,replaced by the most common spelling,Same value typed in different case.
+3.2c,product_name: spelling / case variants,285,replaced by the most common spelling,Same value typed in different case.
+3.2d,customer_name in UPPER/lower case,855,converted to Title Case,Names should look the same everywhere; e-mails are stored in lower case.
+3.3,Duplicate rows (exact + hidden by formatting),400,"removed, first copy kept",All columns identical after standardising; genuine multi-item orders keep both lines.
+3.4a,Rows that cannot be repaired - order_id missing,19,removed (saved in rejected_rows.csv),Without an order reference the row cannot be traced or de-duplicated.
+3.4b,customer_id missing but e-mail known,34,customer_id recovered from e-mail,"Each e-mail belongs to exactly one customer (verified), so the match is safe."
+3.4c,Rows that cannot be repaired - customer_id missing and e-mail unusable,14,removed (saved in rejected_rows.csv),Customer-level analysis needs an owner for every order.
+3.4d,product_id missing but product name known,69,product_id recovered from product name,Every product name maps to exactly one product_id (verified).
+3.4e,Rows that cannot be repaired - product_id and name unusable,0,removed (saved in rejected_rows.csv),Product cannot be identified.
+3.4f,category missing,130,filled from the product master (same product_id),"A product always has the same category/brand, so this is a lookup, not a guess."
+3.4f,sub_category missing,159,filled from the product master (same product_id),"A product always has the same category/brand, so this is a lookup, not a guess."
+3.4f,brand missing,290,filled from the product master (same product_id),"A product always has the same category/brand, so this is a lookup, not a guess."
+3.4f,product_name missing,0,filled from the product master (same product_id),"A product always has the same category/brand, so this is a lookup, not a guess."
+3.5a,Price / discount / total stored as text with symbols,331,"symbols removed, columns converted to numbers","₹, Rs., INR, %, and thousands commas are formatting only."
+3.5b,order_date in non-standard formats,1972,parsed with 4 known formats -> one date type,"dd/mm/yyyy (Indian convention), dd-Mon-yyyy and 'Mon dd, yyyy' are all read unambiguously."
+3.5c,Rows that cannot be repaired - order_date missing or impossible (e.g. 31/02/2025),32,removed (saved in rejected_rows.csv),The date is critical for trend analysis and cannot be guessed.
+3.5d,Rows that cannot be repaired - order_date outside 2025 export window,5,removed (saved in rejected_rows.csv),"Dates such as 1970-01-01 or 2099-12-31 are default/typo values, not real orders."
+3.6a,"Discount missing/invalid, recalculated from total",446,implied discount snapped to a valid value,"Discounts only take values 0,5,10,...,40; an implied value close to one of them is trusted."
+3.6b,"Discount missing/invalid, total also unusable",26,set to 0 % (no discount assumed),Conservative choice: it never inflates the discount given.
+3.6c,"Quantity missing / negative / zero / extreme, recalculated from total",166,quantity = total / (price x (1 - discount)),Only accepted when the result is a clean whole number from 1 to 20.
+3.6d,Rows that cannot be repaired - quantity invalid and not recoverable,12,removed (saved in rejected_rows.csv),Quantity cannot be reconstructed without a reliable total/price.
+3.6e,"Unit price missing / zero / negative, recalculated from total",196,price = total / (quantity x (1 - discount)),Accepted only if within 15 % of the product's usual price.
+3.6f,"Unit price invalid, total unusable",12,replaced by the product's median price,"A product's price barely moves, so its median is a fair stand-in."
+3.6g,Rows that cannot be repaired - unit_price invalid and not recoverable,0,removed (saved in rejected_rows.csv),No price information at all.
+3.6h,total_amount missing,124,"calculated from quantity, price and discount",Derived field.
+3.6i,total_amount does not match quantity x price x (1-discount),296,recalculated,"Components are treated as the source of truth; typical errors are x10, /10 or discount not applied."
+3.6j,shipping_charge missing or negative,362,median charge of the same shipping mode,Low-impact field (not part of revenue); median keeps the distribution intact.
+3.7a,"customer_age impossible (0, -4, 7, 150, 999)",63,"set to missing, then filled below",Nobody is 150 years old; treated as typing errors.
+3.7b,customer_email without '@',90,"set to missing, then filled below",Not a valid address.
+3.7c,pincode with '.0' suffix,72,suffix removed,Excel turned the code into a decimal number.
+3.7d,pincode not 6 digits,74,"set to missing, then filled below",Indian PIN codes have 6 digits.
+3.7e,customer_age missing,589,filled from the same customer's other orders (411 filled),Customer attributes are stable over time.
+3.7e,customer_gender missing,279,filled from the same customer's other orders (197 filled),Customer attributes are stable over time.
+3.7e,customer_segment missing,226,filled from the same customer's other orders (165 filled),Customer attributes are stable over time.
+3.7e,city missing,172,filled from the same customer's other orders (127 filled),Customer attributes are stable over time.
+3.7e,customer_email missing,420,filled from the same customer's other orders (281 filled),Customer attributes are stable over time.
+3.7e,pincode missing,372,filled from the same customer's other orders (261 filled),Customer attributes are stable over time.
+3.7f,customer_age still missing (single-order customers),178,filled with median age 34,Median is robust to outliers; keeps these customers in age-group analysis.
+3.7g,state missing,144,filled from the city -> state/region lookup,A city belongs to exactly one state and region (verified).
+3.7g,region missing,143,filled from the city -> state/region lookup,A city belongs to exactly one state and region (verified).
+3.8a,ship_date earlier than order_date,33,ship_date set to missing,An order cannot ship before it is placed; order_date is the validated field.
+3.8b,delivery_date earlier than order_date,57,delivery_date set to missing,Same logic; those rows keep their status and revenue but are excluded from delivery-time statistics.
+3.8c,rating outside 1-5,37,set to missing,Ratings are on a 1-5 scale. Blank ratings are left blank: no review is not the same as a middling review.
+3.8d,payment_mode missing on one line of a multi-item order,19,copied from the other line of the same order,"Order-level attribute, identical for all lines of an order."
+3.8d,delivery_status missing on one line of a multi-item order,5,copied from the other line of the same order,"Order-level attribute, identical for all lines of an order."
+3.8d,shipping_mode missing on one line of a multi-item order,9,copied from the other line of the same order,"Order-level attribute, identical for all lines of an order."
+3.8d,order_channel missing on one line of a multi-item order,18,copied from the other line of the same order,"Order-level attribute, identical for all lines of an order."
+3.8e,payment_mode still missing,217,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,delivery_status still missing,106,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,shipping_mode still missing,109,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,order_channel still missing,139,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,customer_gender still missing,82,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,customer_segment still missing,61,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,city still missing,45,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,state still missing,0,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.
+3.8e,region still missing,0,labelled 'Unknown',Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue.

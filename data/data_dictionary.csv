@@ -1,0 +1,30 @@
+column,role,description
+order_id,identifier,Order reference; one order can contain several product lines
+order_date,date,Date the order was placed
+ship_date,date,Date the order left the warehouse (blank if it never shipped)
+delivery_date,date,Date delivered to the customer (blank if not delivered)
+customer_id,identifier,Unique customer code
+customer_name,categorical,Customer full name
+customer_email,categorical,Customer e-mail address
+customer_age,numeric,Customer age in years
+customer_gender,categorical,Male / Female / Other
+customer_segment,categorical,"Loyalty tier: Standard, Silver, Gold or Platinum"
+city,categorical,Delivery city
+state,categorical,Indian state of the city
+region,categorical,North / South / East / West / Central
+pincode,categorical,6-digit postal code
+product_id,identifier,Unique product code
+product_name,categorical,Product title
+category,categorical,Top-level product category
+sub_category,categorical,Product sub-category
+brand,categorical,Brand name (fictional)
+quantity,numeric,Units bought in this order line
+unit_price,numeric,Price per unit in INR before discount
+discount_pct,numeric,Percentage discount applied
+shipping_charge,numeric,Delivery fee in INR
+total_amount,numeric,INR payable for the product line after discount (shipping excluded)
+payment_mode,categorical,"UPI, cards, net banking, wallet or cash on delivery"
+delivery_status,categorical,"Delivered, Shipped, In Transit, Pending, Cancelled or Returned"
+shipping_mode,categorical,"Standard, Express or Same Day"
+order_channel,categorical,"Mobile App, Website or Mobile Web"
+rating,numeric,Customer rating 1-5 (blank when no review was left)

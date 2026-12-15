@@ -1,0 +1,1950 @@
+{
+  "dataset": {
+    "raw_rows": 14763,
+    "columns": 29,
+    "numeric_cols": 7,
+    "categorical_cols": 16,
+    "id_cols": 3,
+    "date_cols": 3
+  },
+  "missing_raw": {
+    "cells_total_missing": 13460,
+    "cells_data_entry_gaps": 4678,
+    "columns_with_gaps": 24,
+    "table": [
+      {
+        "column": "rating",
+        "missing_count": 6944,
+        "missing_pct": 47.04,
+        "type": "expected (event never happened / no review)"
+      },
+      {
+        "column": "delivery_date",
+        "missing_count": 987,
+        "missing_pct": 6.69,
+        "type": "expected (event never happened / no review)"
+      },
+      {
+        "column": "ship_date",
+        "missing_count": 851,
+        "missing_pct": 5.76,
+        "type": "expected (event never happened / no review)"
+      },
+      {
+        "column": "customer_age",
+        "missing_count": 541,
+        "missing_pct": 3.66,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "discount_pct",
+        "missing_count": 438,
+        "missing_pct": 2.97,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "customer_email",
+        "missing_count": 342,
+        "missing_pct": 2.32,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "shipping_charge",
+        "missing_count": 327,
+        "missing_pct": 2.21,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "pincode",
+        "missing_count": 308,
+        "missing_pct": 2.09,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "brand",
+        "missing_count": 303,
+        "missing_pct": 2.05,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "customer_gender",
+        "missing_count": 288,
+        "missing_pct": 1.95,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "payment_mode",
+        "missing_count": 241,
+        "missing_pct": 1.63,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "customer_segment",
+        "missing_count": 233,
+        "missing_pct": 1.58,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "city",
+        "missing_count": 177,
+        "missing_pct": 1.2,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "sub_category",
+        "missing_count": 163,
+        "missing_pct": 1.1,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "order_channel",
+        "missing_count": 162,
+        "missing_pct": 1.1,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "unit_price",
+        "missing_count": 151,
+        "missing_pct": 1.02,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "state",
+        "missing_count": 150,
+        "missing_pct": 1.02,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "region",
+        "missing_count": 148,
+        "missing_pct": 1.0,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "category",
+        "missing_count": 136,
+        "missing_pct": 0.92,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "total_amount",
+        "missing_count": 130,
+        "missing_pct": 0.88,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "shipping_mode",
+        "missing_count": 123,
+        "missing_pct": 0.83,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "delivery_status",
+        "missing_count": 113,
+        "missing_pct": 0.77,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "product_id",
+        "missing_count": 70,
+        "missing_pct": 0.47,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "quantity",
+        "missing_count": 61,
+        "missing_pct": 0.41,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "customer_id",
+        "missing_count": 51,
+        "missing_pct": 0.35,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "order_id",
+        "missing_count": 19,
+        "missing_pct": 0.13,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "order_date",
+        "missing_count": 3,
+        "missing_pct": 0.02,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "customer_name",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "type": "data-entry gap"
+      },
+      {
+        "column": "product_name",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "type": "data-entry gap"
+      }
+    ]
+  },
+  "raw_audit": {
+    "Negative quantity": 73,
+    "Zero quantity": 39,
+    "Quantity above 20 (outlier)": 14,
+    "Unit price = 0": 46,
+    "Unit price negative": 27,
+    "Price/discount/total stored as text with symbols": 337,
+    "Discount outside 0-90%": 45,
+    "Negative shipping charge": 48,
+    "Rating outside 1-5": 38,
+    "Customer age outside 16-90": 63,
+    "order_date not in ISO format (mixed formats)": 2038,
+    "order_date unreadable / impossible": 30,
+    "order_date outside 2025": 5,
+    "ship_date earlier than order_date": 37,
+    "delivery_date earlier than order_date": 63,
+    "Invalid e-mail format": 93,
+    "Pincode not 6 digits": 149,
+    "exact_duplicate_rows": 330
+  },
+  "duplicates": {
+    "exact_raw": 330,
+    "hidden": 70,
+    "removed": 400,
+    "repeated_order_ids": 928,
+    "multi_item_orders": 560,
+    "id_conflicts": 0
+  },
+  "validation": [
+    {
+      "check": "No duplicate rows",
+      "result": "PASS"
+    },
+    {
+      "check": "order_id / customer_id / product_id never missing",
+      "result": "PASS"
+    },
+    {
+      "check": "(order_id, product_id) unique",
+      "result": "PASS"
+    },
+    {
+      "check": "quantity is a whole number 1-20",
+      "result": "PASS"
+    },
+    {
+      "check": "unit_price > 0",
+      "result": "PASS"
+    },
+    {
+      "check": "discount between 0 and 90",
+      "result": "PASS"
+    },
+    {
+      "check": "total = quantity x price x (1 - discount)",
+      "result": "PASS"
+    },
+    {
+      "check": "order_date inside 2025",
+      "result": "PASS"
+    },
+    {
+      "check": "ship_date and delivery_date not before order_date",
+      "result": "PASS"
+    },
+    {
+      "check": "category has exactly the 8 standard labels",
+      "result": "PASS"
+    },
+    {
+      "check": "payment_mode labels standard",
+      "result": "PASS"
+    },
+    {
+      "check": "delivery_status labels standard",
+      "result": "PASS"
+    },
+    {
+      "check": "rating missing or 1-5",
+      "result": "PASS"
+    },
+    {
+      "check": "customer_age between 16 and 90",
+      "result": "PASS"
+    },
+    {
+      "check": "one city -> one state, one region",
+      "result": "PASS"
+    }
+  ],
+  "cleaning": {
+    "raw_rows": 14763,
+    "cleaned_rows": 14281,
+    "duplicates_removed": 400,
+    "rejected_rows": 82,
+    "rejected_by_reason": {
+      "order_date missing or impossible (e.g. 31/02/2025)": 32,
+      "order_id missing": 19,
+      "customer_id missing and e-mail unusable": 14,
+      "quantity invalid and not recoverable": 12,
+      "order_date outside 2025 export window": 5
+    },
+    "log": [
+      {
+        "step": "3.1",
+        "issue": "Cells with extra spaces",
+        "count": 2058,
+        "action": "trimmed and collapsed",
+        "justification": "Spaces carry no meaning but break grouping and matching."
+      },
+      {
+        "step": "3.2a",
+        "issue": "Identifiers in lower case",
+        "count": 79,
+        "action": "converted to upper case",
+        "justification": "e.g. 'ord-2025-000123' and 'ORD-2025-000123' are the same order."
+      },
+      {
+        "step": "3.2b",
+        "issue": "category: inconsistent labels",
+        "count": 1448,
+        "action": "mapped to standard labels",
+        "justification": "Category totals would be split across spellings otherwise."
+      },
+      {
+        "step": "3.2b",
+        "issue": "payment_mode: inconsistent labels",
+        "count": 1798,
+        "action": "mapped to standard labels",
+        "justification": "'CC' and 'Credit Card' are the same payment method."
+      },
+      {
+        "step": "3.2b",
+        "issue": "delivery_status: inconsistent labels",
+        "count": 1438,
+        "action": "mapped to standard labels",
+        "justification": "Includes typos such as 'Deliverd' and the US/UK spelling 'Canceled'."
+      },
+      {
+        "step": "3.2b",
+        "issue": "shipping_mode: inconsistent labels",
+        "count": 1135,
+        "action": "mapped to standard labels",
+        "justification": "One label per shipping option."
+      },
+      {
+        "step": "3.2b",
+        "issue": "order_channel: inconsistent labels",
+        "count": 1206,
+        "action": "mapped to standard labels",
+        "justification": "One label per sales channel."
+      },
+      {
+        "step": "3.2b",
+        "issue": "customer_gender: inconsistent labels",
+        "count": 1704,
+        "action": "mapped to standard labels",
+        "justification": "M/F abbreviations expanded to match the full labels."
+      },
+      {
+        "step": "3.2c",
+        "issue": "city: spelling / case variants",
+        "count": 1390,
+        "action": "replaced by the most common spelling",
+        "justification": "Old and new city names (Bangalore/Bengaluru, Gurgaon/Gurugram ...) must count as one city."
+      },
+      {
+        "step": "3.2c",
+        "issue": "state: spelling / case variants",
+        "count": 682,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2c",
+        "issue": "region: spelling / case variants",
+        "count": 455,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2c",
+        "issue": "customer_segment: spelling / case variants",
+        "count": 598,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2c",
+        "issue": "sub_category: spelling / case variants",
+        "count": 572,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2c",
+        "issue": "brand: spelling / case variants",
+        "count": 548,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2c",
+        "issue": "product_name: spelling / case variants",
+        "count": 285,
+        "action": "replaced by the most common spelling",
+        "justification": "Same value typed in different case."
+      },
+      {
+        "step": "3.2d",
+        "issue": "customer_name in UPPER/lower case",
+        "count": 855,
+        "action": "converted to Title Case",
+        "justification": "Names should look the same everywhere; e-mails are stored in lower case."
+      },
+      {
+        "step": "3.3",
+        "issue": "Duplicate rows (exact + hidden by formatting)",
+        "count": 400,
+        "action": "removed, first copy kept",
+        "justification": "All columns identical after standardising; genuine multi-item orders keep both lines."
+      },
+      {
+        "step": "3.4a",
+        "issue": "Rows that cannot be repaired - order_id missing",
+        "count": 19,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "Without an order reference the row cannot be traced or de-duplicated."
+      },
+      {
+        "step": "3.4b",
+        "issue": "customer_id missing but e-mail known",
+        "count": 34,
+        "action": "customer_id recovered from e-mail",
+        "justification": "Each e-mail belongs to exactly one customer (verified), so the match is safe."
+      },
+      {
+        "step": "3.4c",
+        "issue": "Rows that cannot be repaired - customer_id missing and e-mail unusable",
+        "count": 14,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "Customer-level analysis needs an owner for every order."
+      },
+      {
+        "step": "3.4d",
+        "issue": "product_id missing but product name known",
+        "count": 69,
+        "action": "product_id recovered from product name",
+        "justification": "Every product name maps to exactly one product_id (verified)."
+      },
+      {
+        "step": "3.4e",
+        "issue": "Rows that cannot be repaired - product_id and name unusable",
+        "count": 0,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "Product cannot be identified."
+      },
+      {
+        "step": "3.4f",
+        "issue": "category missing",
+        "count": 130,
+        "action": "filled from the product master (same product_id)",
+        "justification": "A product always has the same category/brand, so this is a lookup, not a guess."
+      },
+      {
+        "step": "3.4f",
+        "issue": "sub_category missing",
+        "count": 159,
+        "action": "filled from the product master (same product_id)",
+        "justification": "A product always has the same category/brand, so this is a lookup, not a guess."
+      },
+      {
+        "step": "3.4f",
+        "issue": "brand missing",
+        "count": 290,
+        "action": "filled from the product master (same product_id)",
+        "justification": "A product always has the same category/brand, so this is a lookup, not a guess."
+      },
+      {
+        "step": "3.4f",
+        "issue": "product_name missing",
+        "count": 0,
+        "action": "filled from the product master (same product_id)",
+        "justification": "A product always has the same category/brand, so this is a lookup, not a guess."
+      },
+      {
+        "step": "3.5a",
+        "issue": "Price / discount / total stored as text with symbols",
+        "count": 331,
+        "action": "symbols removed, columns converted to numbers",
+        "justification": "₹, Rs., INR, %, and thousands commas are formatting only."
+      },
+      {
+        "step": "3.5b",
+        "issue": "order_date in non-standard formats",
+        "count": 1972,
+        "action": "parsed with 4 known formats -> one date type",
+        "justification": "dd/mm/yyyy (Indian convention), dd-Mon-yyyy and 'Mon dd, yyyy' are all read unambiguously."
+      },
+      {
+        "step": "3.5c",
+        "issue": "Rows that cannot be repaired - order_date missing or impossible (e.g. 31/02/2025)",
+        "count": 32,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "The date is critical for trend analysis and cannot be guessed."
+      },
+      {
+        "step": "3.5d",
+        "issue": "Rows that cannot be repaired - order_date outside 2025 export window",
+        "count": 5,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "Dates such as 1970-01-01 or 2099-12-31 are default/typo values, not real orders."
+      },
+      {
+        "step": "3.6a",
+        "issue": "Discount missing/invalid, recalculated from total",
+        "count": 446,
+        "action": "implied discount snapped to a valid value",
+        "justification": "Discounts only take values 0,5,10,...,40; an implied value close to one of them is trusted."
+      },
+      {
+        "step": "3.6b",
+        "issue": "Discount missing/invalid, total also unusable",
+        "count": 26,
+        "action": "set to 0 % (no discount assumed)",
+        "justification": "Conservative choice: it never inflates the discount given."
+      },
+      {
+        "step": "3.6c",
+        "issue": "Quantity missing / negative / zero / extreme, recalculated from total",
+        "count": 166,
+        "action": "quantity = total / (price x (1 - discount))",
+        "justification": "Only accepted when the result is a clean whole number from 1 to 20."
+      },
+      {
+        "step": "3.6d",
+        "issue": "Rows that cannot be repaired - quantity invalid and not recoverable",
+        "count": 12,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "Quantity cannot be reconstructed without a reliable total/price."
+      },
+      {
+        "step": "3.6e",
+        "issue": "Unit price missing / zero / negative, recalculated from total",
+        "count": 196,
+        "action": "price = total / (quantity x (1 - discount))",
+        "justification": "Accepted only if within 15 % of the product's usual price."
+      },
+      {
+        "step": "3.6f",
+        "issue": "Unit price invalid, total unusable",
+        "count": 12,
+        "action": "replaced by the product's median price",
+        "justification": "A product's price barely moves, so its median is a fair stand-in."
+      },
+      {
+        "step": "3.6g",
+        "issue": "Rows that cannot be repaired - unit_price invalid and not recoverable",
+        "count": 0,
+        "action": "removed (saved in rejected_rows.csv)",
+        "justification": "No price information at all."
+      },
+      {
+        "step": "3.6h",
+        "issue": "total_amount missing",
+        "count": 124,
+        "action": "calculated from quantity, price and discount",
+        "justification": "Derived field."
+      },
+      {
+        "step": "3.6i",
+        "issue": "total_amount does not match quantity x price x (1-discount)",
+        "count": 296,
+        "action": "recalculated",
+        "justification": "Components are treated as the source of truth; typical errors are x10, /10 or discount not applied."
+      },
+      {
+        "step": "3.6j",
+        "issue": "shipping_charge missing or negative",
+        "count": 362,
+        "action": "median charge of the same shipping mode",
+        "justification": "Low-impact field (not part of revenue); median keeps the distribution intact."
+      },
+      {
+        "step": "3.7a",
+        "issue": "customer_age impossible (0, -4, 7, 150, 999)",
+        "count": 63,
+        "action": "set to missing, then filled below",
+        "justification": "Nobody is 150 years old; treated as typing errors."
+      },
+      {
+        "step": "3.7b",
+        "issue": "customer_email without '@'",
+        "count": 90,
+        "action": "set to missing, then filled below",
+        "justification": "Not a valid address."
+      },
+      {
+        "step": "3.7c",
+        "issue": "pincode with '.0' suffix",
+        "count": 72,
+        "action": "suffix removed",
+        "justification": "Excel turned the code into a decimal number."
+      },
+      {
+        "step": "3.7d",
+        "issue": "pincode not 6 digits",
+        "count": 74,
+        "action": "set to missing, then filled below",
+        "justification": "Indian PIN codes have 6 digits."
+      },
+      {
+        "step": "3.7e",
+        "issue": "customer_age missing",
+        "count": 589,
+        "action": "filled from the same customer's other orders (411 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7e",
+        "issue": "customer_gender missing",
+        "count": 279,
+        "action": "filled from the same customer's other orders (197 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7e",
+        "issue": "customer_segment missing",
+        "count": 226,
+        "action": "filled from the same customer's other orders (165 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7e",
+        "issue": "city missing",
+        "count": 172,
+        "action": "filled from the same customer's other orders (127 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7e",
+        "issue": "customer_email missing",
+        "count": 420,
+        "action": "filled from the same customer's other orders (281 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7e",
+        "issue": "pincode missing",
+        "count": 372,
+        "action": "filled from the same customer's other orders (261 filled)",
+        "justification": "Customer attributes are stable over time."
+      },
+      {
+        "step": "3.7f",
+        "issue": "customer_age still missing (single-order customers)",
+        "count": 178,
+        "action": "filled with median age 34",
+        "justification": "Median is robust to outliers; keeps these customers in age-group analysis."
+      },
+      {
+        "step": "3.7g",
+        "issue": "state missing",
+        "count": 144,
+        "action": "filled from the city -> state/region lookup",
+        "justification": "A city belongs to exactly one state and region (verified)."
+      },
+      {
+        "step": "3.7g",
+        "issue": "region missing",
+        "count": 143,
+        "action": "filled from the city -> state/region lookup",
+        "justification": "A city belongs to exactly one state and region (verified)."
+      },
+      {
+        "step": "3.8a",
+        "issue": "ship_date earlier than order_date",
+        "count": 33,
+        "action": "ship_date set to missing",
+        "justification": "An order cannot ship before it is placed; order_date is the validated field."
+      },
+      {
+        "step": "3.8b",
+        "issue": "delivery_date earlier than order_date",
+        "count": 57,
+        "action": "delivery_date set to missing",
+        "justification": "Same logic; those rows keep their status and revenue but are excluded from delivery-time statistics."
+      },
+      {
+        "step": "3.8c",
+        "issue": "rating outside 1-5",
+        "count": 37,
+        "action": "set to missing",
+        "justification": "Ratings are on a 1-5 scale. Blank ratings are left blank: no review is not the same as a middling review."
+      },
+      {
+        "step": "3.8d",
+        "issue": "payment_mode missing on one line of a multi-item order",
+        "count": 19,
+        "action": "copied from the other line of the same order",
+        "justification": "Order-level attribute, identical for all lines of an order."
+      },
+      {
+        "step": "3.8d",
+        "issue": "delivery_status missing on one line of a multi-item order",
+        "count": 5,
+        "action": "copied from the other line of the same order",
+        "justification": "Order-level attribute, identical for all lines of an order."
+      },
+      {
+        "step": "3.8d",
+        "issue": "shipping_mode missing on one line of a multi-item order",
+        "count": 9,
+        "action": "copied from the other line of the same order",
+        "justification": "Order-level attribute, identical for all lines of an order."
+      },
+      {
+        "step": "3.8d",
+        "issue": "order_channel missing on one line of a multi-item order",
+        "count": 18,
+        "action": "copied from the other line of the same order",
+        "justification": "Order-level attribute, identical for all lines of an order."
+      },
+      {
+        "step": "3.8e",
+        "issue": "payment_mode still missing",
+        "count": 217,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "delivery_status still missing",
+        "count": 106,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "shipping_mode still missing",
+        "count": 109,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "order_channel still missing",
+        "count": 139,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "customer_gender still missing",
+        "count": 82,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "customer_segment still missing",
+        "count": 61,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "city still missing",
+        "count": 45,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "state still missing",
+        "count": 0,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      },
+      {
+        "step": "3.8e",
+        "issue": "region still missing",
+        "count": 0,
+        "action": "labelled 'Unknown'",
+        "justification": "Cannot be inferred safely. 'Unknown' keeps the row visible; unknown delivery status is not counted as revenue."
+      }
+    ],
+    "before_after": [
+      {
+        "measure": "Rows",
+        "raw": 14763,
+        "cleaned": 14281
+      },
+      {
+        "measure": "Columns",
+        "raw": 29,
+        "cleaned": 37
+      },
+      {
+        "measure": "Duplicate rows",
+        "raw": 330,
+        "cleaned": 0
+      },
+      {
+        "measure": "Missing cells that were data-entry gaps",
+        "raw": 4678,
+        "cleaned": 250
+      },
+      {
+        "measure": "Distinct category spellings",
+        "raw": 45,
+        "cleaned": 8
+      },
+      {
+        "measure": "Distinct payment-mode spellings",
+        "raw": 28,
+        "cleaned": 7
+      },
+      {
+        "measure": "Distinct delivery-status spellings",
+        "raw": 28,
+        "cleaned": 7
+      },
+      {
+        "measure": "Distinct city spellings",
+        "raw": 101,
+        "cleaned": 32
+      },
+      {
+        "measure": "Rows with a negative or zero quantity",
+        "raw": 112,
+        "cleaned": 0
+      },
+      {
+        "measure": "Rows with unit price <= 0",
+        "raw": 73,
+        "cleaned": 0
+      }
+    ],
+    "rows_with_any_repair": 2279
+  },
+  "kpis": {
+    "revenue": 42775518.8,
+    "orders_placed": 13725,
+    "completed_orders": 11943,
+    "aov": 3581.6393535962484,
+    "units_sold": 17429,
+    "top_category": "Electronics",
+    "top_category_share": 64.54389665988107,
+    "top_category_by_units": "Fashion",
+    "best_product": "Air 14 Student Laptop",
+    "best_product_revenue": 5277577.9,
+    "best_product_units_name": "Stretch Leggings Pack of 2",
+    "best_product_units": 652,
+    "realization_pct": 87.39134633149382,
+    "cancel_rate": 5.413479052823315,
+    "return_rate": 5.522768670309654,
+    "in_pipeline_pct": 1.2750455373406193,
+    "customers": 6752,
+    "avg_rating": 3.906922288892141,
+    "avg_delivery_days": 5.083891804602342,
+    "gross_all_status": 48947087.550000004,
+    "valid_lines": 14281,
+    "completed_lines": 12437,
+    "table": [
+      {
+        "KPI": "Total Revenue",
+        "Value": "₹4,27,75,519",
+        "Meaning": "Value of all completed (Delivered) sales after discount"
+      },
+      {
+        "KPI": "Total Orders Placed",
+        "Value": "13,725",
+        "Meaning": "Valid order IDs of any status"
+      },
+      {
+        "KPI": "Completed Orders",
+        "Value": "11,943",
+        "Meaning": "Order IDs with status Delivered"
+      },
+      {
+        "KPI": "Average Order Value",
+        "Value": "₹3,582",
+        "Meaning": "Total revenue / completed orders"
+      },
+      {
+        "KPI": "Total Units Sold",
+        "Value": "17,429",
+        "Meaning": "Sum of quantity on completed order lines"
+      },
+      {
+        "KPI": "Top-Selling Category",
+        "Value": "Electronics (64.5% of revenue)",
+        "Meaning": "Category with the highest sales contribution"
+      },
+      {
+        "KPI": "Best Revenue-Generating Product",
+        "Value": "Air 14 Student Laptop (₹52.78 L)",
+        "Meaning": "Product with the highest revenue"
+      },
+      {
+        "KPI": "Most Units Sold (product)",
+        "Value": "Stretch Leggings Pack of 2 (652 units)",
+        "Meaning": "Product with the highest demand"
+      },
+      {
+        "KPI": "Revenue Realization",
+        "Value": "87.4%",
+        "Meaning": "Completed revenue / value of all placed order lines"
+      },
+      {
+        "KPI": "Cancellation Rate",
+        "Value": "5.4%",
+        "Meaning": "Cancelled orders / orders placed"
+      },
+      {
+        "KPI": "Return Rate",
+        "Value": "5.5%",
+        "Meaning": "Returned orders / orders placed"
+      },
+      {
+        "KPI": "Active Customers",
+        "Value": "6,752",
+        "Meaning": "Customers with at least one completed order"
+      },
+      {
+        "KPI": "Average Rating",
+        "Value": "3.91 / 5",
+        "Meaning": "Mean of ratings left on completed orders"
+      },
+      {
+        "KPI": "Average Delivery Time",
+        "Value": "5.1 days",
+        "Meaning": "Order date to delivery date, completed orders with valid dates"
+      }
+    ]
+  },
+  "category_table": [
+    {
+      "category": "Electronics",
+      "revenue": 27608986.65,
+      "units": 2958.0,
+      "orders": 2696,
+      "revenue_share_pct": 64.54389665988107,
+      "units_share_pct": 16.97171381031614
+    },
+    {
+      "category": "Fashion",
+      "revenue": 5561664.25,
+      "units": 4276.0,
+      "orders": 2740,
+      "revenue_share_pct": 13.00197965103348,
+      "units_share_pct": 24.533822938780194
+    },
+    {
+      "category": "Home & Kitchen",
+      "revenue": 4307562.55,
+      "units": 2682.0,
+      "orders": 2099,
+      "revenue_share_pct": 10.070158517867,
+      "units_share_pct": 15.388146193126397
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "revenue": 1548269.3,
+      "units": 2241.0,
+      "orders": 1479,
+      "revenue_share_pct": 3.6195219682525517,
+      "units_share_pct": 12.857880543921052
+    },
+    {
+      "category": "Sports & Fitness",
+      "revenue": 1337293.0,
+      "units": 1259.0,
+      "orders": 902,
+      "revenue_share_pct": 3.1263045721376503,
+      "units_share_pct": 7.2235928624705945
+    },
+    {
+      "category": "Grocery & Gourmet",
+      "revenue": 1067543.1,
+      "units": 1780.0,
+      "orders": 903,
+      "revenue_share_pct": 2.495687089130057,
+      "units_share_pct": 10.21286361810775
+    },
+    {
+      "category": "Books",
+      "revenue": 674219.3,
+      "units": 1338.0,
+      "orders": 896,
+      "revenue_share_pct": 1.576180298717967,
+      "units_share_pct": 7.676860405072006
+    },
+    {
+      "category": "Toys & Baby",
+      "revenue": 669980.65,
+      "units": 895.0,
+      "orders": 642,
+      "revenue_share_pct": 1.5662712429802255,
+      "units_share_pct": 5.135119628205864
+    }
+  ],
+  "top_products_revenue": [
+    {
+      "product_id": "P1005",
+      "product_name": "Air 14 Student Laptop",
+      "category": "Electronics",
+      "revenue": 5277577.9,
+      "units": 152.0,
+      "orders": 138
+    },
+    {
+      "product_id": "P1001",
+      "product_name": "Nova 5G Smartphone 128GB",
+      "category": "Electronics",
+      "revenue": 5156517.9,
+      "units": 310.0,
+      "orders": 283
+    },
+    {
+      "product_id": "P1004",
+      "product_name": "Book 15 Laptop Core i5",
+      "category": "Electronics",
+      "revenue": 3917468.7,
+      "units": 80.0,
+      "orders": 75
+    },
+    {
+      "product_id": "P1013",
+      "product_name": "43-inch 4K Smart TV",
+      "category": "Electronics",
+      "revenue": 3784073.7,
+      "units": 170.0,
+      "orders": 158
+    },
+    {
+      "product_id": "P1002",
+      "product_name": "Nova Pro 5G Smartphone 256GB",
+      "category": "Electronics",
+      "revenue": 2036871.4000000001,
+      "units": 66.0,
+      "orders": 63
+    },
+    {
+      "product_id": "P1029",
+      "product_name": "Digital Air Fryer 4.5L",
+      "category": "Home & Kitchen",
+      "revenue": 1660439.1,
+      "units": 312.0,
+      "orders": 242
+    },
+    {
+      "product_id": "P1010",
+      "product_name": "Tab 10 Android Tablet",
+      "category": "Electronics",
+      "revenue": 1611305.5,
+      "units": 100.0,
+      "orders": 90
+    },
+    {
+      "product_id": "P1015",
+      "product_name": "1TB Portable SSD",
+      "category": "Electronics",
+      "revenue": 1355009.65,
+      "units": 206.0,
+      "orders": 196
+    },
+    {
+      "product_id": "P1003",
+      "product_name": "A10 Smartphone 64GB",
+      "category": "Electronics",
+      "revenue": 1045098.6,
+      "units": 122.0,
+      "orders": 111
+    },
+    {
+      "product_id": "P1008",
+      "product_name": "S2 Fitness Smartwatch",
+      "category": "Electronics",
+      "revenue": 1017277.05,
+      "units": 288.0,
+      "orders": 265
+    }
+  ],
+  "top_products_units": [
+    {
+      "product_id": "P1021",
+      "product_name": "Stretch Leggings Pack of 2",
+      "category": "Fashion",
+      "revenue": 410357.95,
+      "units": 652.0,
+      "orders": 415
+    },
+    {
+      "product_id": "P1033",
+      "product_name": "Steel Water Bottle 1L",
+      "category": "Home & Kitchen",
+      "revenue": 251508.2,
+      "units": 573.0,
+      "orders": 460
+    },
+    {
+      "product_id": "P1059",
+      "product_name": "Premium Almonds 1kg",
+      "category": "Grocery & Gourmet",
+      "revenue": 460074.9,
+      "units": 569.0,
+      "orders": 288
+    },
+    {
+      "product_id": "P1044",
+      "product_name": "Gentle Face Wash 100ml",
+      "category": "Beauty & Personal Care",
+      "revenue": 120438.55,
+      "units": 539.0,
+      "orders": 361
+    },
+    {
+      "product_id": "P1024",
+      "product_name": "Genuine Leather Wallet",
+      "category": "Fashion",
+      "revenue": 377408.95,
+      "units": 533.0,
+      "orders": 335
+    },
+    {
+      "product_id": "P1016",
+      "product_name": "Cotton T-Shirt Pack of 3",
+      "category": "Fashion",
+      "revenue": 395727.9,
+      "units": 496.0,
+      "orders": 336
+    },
+    {
+      "product_id": "P1017",
+      "product_name": "Slim Fit Denim Jeans",
+      "category": "Fashion",
+      "revenue": 702408.5,
+      "units": 439.0,
+      "orders": 283
+    },
+    {
+      "product_id": "P1025",
+      "product_name": "Laptop Backpack 30L",
+      "category": "Fashion",
+      "revenue": 575961.75,
+      "units": 409.0,
+      "orders": 261
+    },
+    {
+      "product_id": "P1031",
+      "product_name": "Cotton Double Bedsheet Set",
+      "category": "Home & Kitchen",
+      "revenue": 361999.45,
+      "units": 406.0,
+      "orders": 324
+    },
+    {
+      "product_id": "P1037",
+      "product_name": "Blackout Curtains Set of 2",
+      "category": "Home & Kitchen",
+      "revenue": 496624.0,
+      "units": 398.0,
+      "orders": 312
+    }
+  ],
+  "monthly": [
+    {
+      "order_month": "2025-01",
+      "revenue": 3024414.2,
+      "orders": 880,
+      "units": 1281.0,
+      "aov": 3436.8343181818186,
+      "mom_growth_pct": null,
+      "orders_placed": 993,
+      "realization_pct": 90.85687174866544,
+      "label": "Jan"
+    },
+    {
+      "order_month": "2025-02",
+      "revenue": 2611499.7,
+      "orders": 663,
+      "units": 985.0,
+      "aov": 3938.913574660634,
+      "mom_growth_pct": -13.652710002485769,
+      "orders_placed": 763,
+      "realization_pct": 88.60226325796549,
+      "label": "Feb"
+    },
+    {
+      "order_month": "2025-03",
+      "revenue": 3245705.1,
+      "orders": 827,
+      "units": 1232.0,
+      "aov": 3924.673639661427,
+      "mom_growth_pct": 24.285103306732147,
+      "orders_placed": 923,
+      "realization_pct": 92.01312868256937,
+      "label": "Mar"
+    },
+    {
+      "order_month": "2025-04",
+      "revenue": 2453720.0,
+      "orders": 814,
+      "units": 1190.0,
+      "aov": 3014.3980343980343,
+      "mom_growth_pct": -24.40101844126258,
+      "orders_placed": 917,
+      "realization_pct": 88.1764270255725,
+      "label": "Apr"
+    },
+    {
+      "order_month": "2025-05",
+      "revenue": 3266515.0,
+      "orders": 837,
+      "units": 1238.0,
+      "aov": 3902.646356033453,
+      "mom_growth_pct": 33.12501018861158,
+      "orders_placed": 959,
+      "realization_pct": 85.4813683268085,
+      "label": "May"
+    },
+    {
+      "order_month": "2025-06",
+      "revenue": 2839163.6,
+      "orders": 815,
+      "units": 1169.0,
+      "aov": 3483.636319018405,
+      "mom_growth_pct": -13.082793129681015,
+      "orders_placed": 918,
+      "realization_pct": 84.9667598304378,
+      "label": "Jun"
+    },
+    {
+      "order_month": "2025-07",
+      "revenue": 3653832.25,
+      "orders": 1097,
+      "units": 1622.0,
+      "aov": 3330.749544211486,
+      "mom_growth_pct": 28.69396642025137,
+      "orders_placed": 1266,
+      "realization_pct": 86.05198899793417,
+      "label": "Jul"
+    },
+    {
+      "order_month": "2025-08",
+      "revenue": 3564408.45,
+      "orders": 1005,
+      "units": 1505.0,
+      "aov": 3546.675074626866,
+      "mom_growth_pct": -2.4473975235179357,
+      "orders_placed": 1165,
+      "realization_pct": 86.6346057325412,
+      "label": "Aug"
+    },
+    {
+      "order_month": "2025-09",
+      "revenue": 3786753.6,
+      "orders": 922,
+      "units": 1310.0,
+      "aov": 4107.108026030369,
+      "mom_growth_pct": 6.237925678803724,
+      "orders_placed": 1034,
+      "realization_pct": 89.36750592785602,
+      "label": "Sep"
+    },
+    {
+      "order_month": "2025-10",
+      "revenue": 5594077.0,
+      "orders": 1628,
+      "units": 2336.0,
+      "aov": 3436.1652334152336,
+      "mom_growth_pct": 47.72751519929894,
+      "orders_placed": 1840,
+      "realization_pct": 89.72369915839639,
+      "label": "Oct"
+    },
+    {
+      "order_month": "2025-11",
+      "revenue": 5258893.8,
+      "orders": 1479,
+      "units": 2123.0,
+      "aov": 3555.7091277890463,
+      "mom_growth_pct": -5.991751633021858,
+      "orders_placed": 1673,
+      "realization_pct": 90.20840234219636,
+      "label": "Nov"
+    },
+    {
+      "order_month": "2025-12",
+      "revenue": 3476536.1,
+      "orders": 976,
+      "units": 1438.0,
+      "aov": 3562.024692622951,
+      "mom_growth_pct": -33.892255059419526,
+      "orders_placed": 1274,
+      "realization_pct": 76.64780317639396,
+      "label": "Dec"
+    }
+  ],
+  "status_table": [
+    {
+      "status": "Delivered",
+      "orders": 11943,
+      "order_share_pct": 87.01639344262296,
+      "value": 42775518.8,
+      "value_share_pct": 87.39134633149382
+    },
+    {
+      "status": "Returned",
+      "orders": 758,
+      "order_share_pct": 5.522768670309654,
+      "value": 2633830.6,
+      "value_share_pct": 5.380975113809401
+    },
+    {
+      "status": "Cancelled",
+      "orders": 743,
+      "order_share_pct": 5.413479052823315,
+      "value": 2486335.55,
+      "value_share_pct": 5.079639411558818
+    },
+    {
+      "status": "Unknown",
+      "orders": 106,
+      "order_share_pct": 0.7723132969034608,
+      "value": 453520.65,
+      "value_share_pct": 0.9265528812857835
+    },
+    {
+      "status": "In Transit",
+      "orders": 67,
+      "order_share_pct": 0.48816029143898,
+      "value": 218073.55000000002,
+      "value_share_pct": 0.44552916407382853
+    },
+    {
+      "status": "Shipped",
+      "orders": 60,
+      "order_share_pct": 0.4371584699453552,
+      "value": 191390.35,
+      "value_share_pct": 0.39101478674189266
+    },
+    {
+      "status": "Pending",
+      "orders": 48,
+      "order_share_pct": 0.34972677595628415,
+      "value": 188418.05,
+      "value_share_pct": 0.3849423110364408
+    }
+  ],
+  "payment_table": [
+    {
+      "payment": "UPI",
+      "placed": 5065,
+      "cancelled": 223,
+      "returned": 276,
+      "share_of_orders_pct": 36.90346083788707,
+      "cancel_rate_pct": 4.402764067127345,
+      "return_rate_pct": 5.449160908193484
+    },
+    {
+      "payment": "Cash on Delivery",
+      "placed": 2464,
+      "cancelled": 228,
+      "returned": 161,
+      "share_of_orders_pct": 17.95264116575592,
+      "cancel_rate_pct": 9.253246753246753,
+      "return_rate_pct": 6.534090909090909
+    },
+    {
+      "payment": "Credit Card",
+      "placed": 2336,
+      "cancelled": 117,
+      "returned": 132,
+      "share_of_orders_pct": 17.020036429872494,
+      "cancel_rate_pct": 5.008561643835616,
+      "return_rate_pct": 5.650684931506849
+    },
+    {
+      "payment": "Debit Card",
+      "placed": 1761,
+      "cancelled": 84,
+      "returned": 79,
+      "share_of_orders_pct": 12.830601092896174,
+      "cancel_rate_pct": 4.770017035775128,
+      "return_rate_pct": 4.486087450312323
+    },
+    {
+      "payment": "Wallet",
+      "placed": 953,
+      "cancelled": 38,
+      "returned": 53,
+      "share_of_orders_pct": 6.943533697632058,
+      "cancel_rate_pct": 3.987408184679958,
+      "return_rate_pct": 5.561385099685205
+    },
+    {
+      "payment": "Net Banking",
+      "placed": 929,
+      "cancelled": 44,
+      "returned": 48,
+      "share_of_orders_pct": 6.768670309653917,
+      "cancel_rate_pct": 4.736275565123789,
+      "return_rate_pct": 5.166846071044134
+    },
+    {
+      "payment": "Unknown",
+      "placed": 217,
+      "cancelled": 9,
+      "returned": 9,
+      "share_of_orders_pct": 1.581056466302368,
+      "cancel_rate_pct": 4.147465437788019,
+      "return_rate_pct": 4.147465437788019
+    }
+  ],
+  "value_leakage": {
+    "cancelled": 2486335.55,
+    "returned": 2633830.6,
+    "pipeline": 597881.95
+  },
+  "city_table": [
+    {
+      "city": "Bengaluru",
+      "revenue": 4695789.0,
+      "orders": 1086,
+      "customers": 592,
+      "units": 1586.0,
+      "aov": 4323.9309392265195,
+      "revenue_share_pct": 10.977748795883688
+    },
+    {
+      "city": "Delhi",
+      "revenue": 4043510.6,
+      "orders": 1152,
+      "customers": 668,
+      "units": 1651.0,
+      "aov": 3509.991840277778,
+      "revenue_share_pct": 9.452861621400137
+    },
+    {
+      "city": "Mumbai",
+      "revenue": 3972196.85,
+      "orders": 1122,
+      "customers": 680,
+      "units": 1691.0,
+      "aov": 3540.282397504456,
+      "revenue_share_pct": 9.28614535003606
+    },
+    {
+      "city": "Kolkata",
+      "revenue": 2713542.15,
+      "orders": 694,
+      "customers": 374,
+      "units": 1014.0,
+      "aov": 3910.003097982709,
+      "revenue_share_pct": 6.34368027816883
+    },
+    {
+      "city": "Hyderabad",
+      "revenue": 2591884.3,
+      "orders": 796,
+      "customers": 437,
+      "units": 1144.0,
+      "aov": 3256.1360552763817,
+      "revenue_share_pct": 6.059270285226792
+    },
+    {
+      "city": "Chennai",
+      "revenue": 2344762.55,
+      "orders": 691,
+      "customers": 382,
+      "units": 1007.0,
+      "aov": 3393.2887843704775,
+      "revenue_share_pct": 5.481552569737623
+    },
+    {
+      "city": "Pune",
+      "revenue": 2113283.05,
+      "orders": 581,
+      "customers": 321,
+      "units": 888.0,
+      "aov": 3637.320223752151,
+      "revenue_share_pct": 4.940403084018235
+    },
+    {
+      "city": "Ahmedabad",
+      "revenue": 1603829.45,
+      "orders": 534,
+      "customers": 289,
+      "units": 785.0,
+      "aov": 3003.425936329588,
+      "revenue_share_pct": 3.749409697399159
+    },
+    {
+      "city": "Lucknow",
+      "revenue": 1413473.15,
+      "orders": 339,
+      "customers": 185,
+      "units": 492.0,
+      "aov": 4169.537315634218,
+      "revenue_share_pct": 3.3043974442689867
+    },
+    {
+      "city": "Surat",
+      "revenue": 1225701.7,
+      "orders": 297,
+      "customers": 173,
+      "units": 444.0,
+      "aov": 4126.941750841751,
+      "revenue_share_pct": 2.8654280167374613
+    },
+    {
+      "city": "Gurugram",
+      "revenue": 1212901.25,
+      "orders": 368,
+      "customers": 197,
+      "units": 518.0,
+      "aov": 3295.9273097826085,
+      "revenue_share_pct": 2.8355033066250037
+    },
+    {
+      "city": "Bhubaneswar",
+      "revenue": 1110581.3,
+      "orders": 303,
+      "customers": 180,
+      "units": 431.0,
+      "aov": 3665.2848184818486,
+      "revenue_share_pct": 2.5963011815066523
+    },
+    {
+      "city": "Chandigarh",
+      "revenue": 1062655.3,
+      "orders": 252,
+      "customers": 143,
+      "units": 373.0,
+      "aov": 4216.886111111111,
+      "revenue_share_pct": 2.4842604597468965
+    },
+    {
+      "city": "Indore",
+      "revenue": 1007014.7,
+      "orders": 274,
+      "customers": 158,
+      "units": 391.0,
+      "aov": 3675.236131386861,
+      "revenue_share_pct": 2.3541846557335036
+    },
+    {
+      "city": "Jaipur",
+      "revenue": 975857.6,
+      "orders": 335,
+      "customers": 197,
+      "units": 478.0,
+      "aov": 2913.0077611940296,
+      "revenue_share_pct": 2.2813460301035553
+    },
+    {
+      "city": "Noida",
+      "revenue": 960975.25,
+      "orders": 273,
+      "customers": 167,
+      "units": 385.0,
+      "aov": 3520.055860805861,
+      "revenue_share_pct": 2.246554283755408
+    },
+    {
+      "city": "Patna",
+      "revenue": 928338.85,
+      "orders": 277,
+      "customers": 152,
+      "units": 423.0,
+      "aov": 3351.4037906137182,
+      "revenue_share_pct": 2.1702573716066773
+    },
+    {
+      "city": "Vadodara",
+      "revenue": 918734.6,
+      "orders": 218,
+      "customers": 115,
+      "units": 311.0,
+      "aov": 4214.378899082569,
+      "revenue_share_pct": 2.147804692435431
+    },
+    {
+      "city": "Bhopal",
+      "revenue": 907864.2,
+      "orders": 193,
+      "customers": 111,
+      "units": 257.0,
+      "aov": 4703.959585492228,
+      "revenue_share_pct": 2.122392025786488
+    },
+    {
+      "city": "Nagpur",
+      "revenue": 868804.9,
+      "orders": 277,
+      "customers": 152,
+      "units": 401.0,
+      "aov": 3136.4797833935017,
+      "revenue_share_pct": 2.0310797492887454
+    },
+    {
+      "city": "Kochi",
+      "revenue": 786780.95,
+      "orders": 265,
+      "customers": 154,
+      "units": 372.0,
+      "aov": 2968.984716981132,
+      "revenue_share_pct": 1.839325324559243
+    },
+    {
+      "city": "Visakhapatnam",
+      "revenue": 772865.8,
+      "orders": 236,
+      "customers": 134,
+      "units": 352.0,
+      "aov": 3274.8550847457627,
+      "revenue_share_pct": 1.8067946846269463
+    },
+    {
+      "city": "Coimbatore",
+      "revenue": 690235.65,
+      "orders": 189,
+      "customers": 106,
+      "units": 283.0,
+      "aov": 3652.0404761904765,
+      "revenue_share_pct": 1.6136230941516954
+    },
+    {
+      "city": "Nashik",
+      "revenue": 638948.65,
+      "orders": 155,
+      "customers": 88,
+      "units": 225.0,
+      "aov": 4122.24935483871,
+      "revenue_share_pct": 1.4937250743525758
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "revenue": 516335.2,
+      "orders": 139,
+      "customers": 82,
+      "units": 213.0,
+      "aov": 3714.641726618705,
+      "revenue_share_pct": 1.207081093309849
+    },
+    {
+      "city": "Dehradun",
+      "revenue": 501439.65,
+      "orders": 172,
+      "customers": 86,
+      "units": 239.0,
+      "aov": 2915.3468023255814,
+      "revenue_share_pct": 1.1722584881892772
+    },
+    {
+      "city": "Ranchi",
+      "revenue": 446900.85,
+      "orders": 173,
+      "customers": 94,
+      "units": 256.0,
+      "aov": 2583.2419075144508,
+      "revenue_share_pct": 1.0447584565590353
+    },
+    {
+      "city": "Raipur",
+      "revenue": 439119.6,
+      "orders": 130,
+      "customers": 78,
+      "units": 189.0,
+      "aov": 3377.8430769230768,
+      "revenue_share_pct": 1.026567560882511
+    },
+    {
+      "city": "Mysuru",
+      "revenue": 422381.5,
+      "orders": 114,
+      "customers": 73,
+      "units": 173.0,
+      "aov": 3705.1008771929824,
+      "revenue_share_pct": 0.9874374685550278
+    },
+    {
+      "city": "Guwahati",
+      "revenue": 421035.1,
+      "orders": 160,
+      "customers": 89,
+      "units": 238.0,
+      "aov": 2631.4693749999997,
+      "revenue_share_pct": 0.9842898737677028
+    },
+    {
+      "city": "Cuttack",
+      "revenue": 372670.9,
+      "orders": 109,
+      "customers": 56,
+      "units": 161.0,
+      "aov": 3418.9990825688074,
+      "revenue_share_pct": 0.871224734274877
+    }
+  ],
+  "region_table": [
+    {
+      "region": "South",
+      "revenue": 12834268.35,
+      "orders": 3525,
+      "customers": 1969,
+      "aov": 3640.9271914893616,
+      "revenue_share_pct": 30.003770170520994
+    },
+    {
+      "region": "West",
+      "revenue": 10484725.95,
+      "orders": 2918,
+      "customers": 1677,
+      "aov": 3593.1206134338586,
+      "revenue_share_pct": 24.511043335376215
+    },
+    {
+      "region": "North",
+      "revenue": 10233420.05,
+      "orders": 2904,
+      "customers": 1656,
+      "aov": 3523.904975895317,
+      "revenue_share_pct": 23.92354397347485
+    },
+    {
+      "region": "East",
+      "revenue": 5994563.7,
+      "orders": 1719,
+      "customers": 948,
+      "aov": 3487.2389179755673,
+      "revenue_share_pct": 14.014005833635851
+    },
+    {
+      "region": "Central",
+      "revenue": 3228540.75,
+      "orders": 877,
+      "customers": 502,
+      "aov": 3681.346351197263,
+      "revenue_share_pct": 7.547636686992094
+    }
+  ],
+  "customers": {
+    "active": 6752,
+    "repeat": 2757,
+    "repeat_pct": 40.83234597156398,
+    "repeat_revenue_share": 67.13490345790967,
+    "repeat_order_share": 66.5494431884786,
+    "avg_orders_per_customer": 1.7688092417061612,
+    "one_time_aov": 3518.952578222779,
+    "repeat_aov": 3613.1483706592853,
+    "median_gap_days": 61.0,
+    "top10_share": 54.66705631165835,
+    "top20_share": 71.83029174622192,
+    "gini": 0.6644066026714159,
+    "orders_distribution": {
+      "1": 3995,
+      "2": 1572,
+      "3": 641,
+      "4": 260,
+      "5": 124,
+      "6-10": 143,
+      "11+": 17
+    },
+    "segment_table": [
+      {
+        "customer_segment": "Standard",
+        "customers": 3046,
+        "orders": 4912,
+        "revenue": 14696321.85,
+        "orders_per_customer": 1.612606697307945,
+        "revenue_per_customer": 4824.793778726198,
+        "aov": 2991.922200732899,
+        "revenue_share_pct": 34.35685238258291
+      },
+      {
+        "customer_segment": "Silver",
+        "customers": 1736,
+        "orders": 3076,
+        "revenue": 10601545.5,
+        "orders_per_customer": 1.771889400921659,
+        "revenue_per_customer": 6106.881048387097,
+        "aov": 3446.5362483745125,
+        "revenue_share_pct": 24.784142419331687
+      },
+      {
+        "customer_segment": "Gold",
+        "customers": 1246,
+        "orders": 2365,
+        "revenue": 9844640.5,
+        "orders_per_customer": 1.8980738362760834,
+        "revenue_per_customer": 7900.995585874799,
+        "aov": 4162.638689217759,
+        "revenue_share_pct": 23.01466066613785
+      },
+      {
+        "customer_segment": "Platinum",
+        "customers": 673,
+        "orders": 1539,
+        "revenue": 7436334.4,
+        "orders_per_customer": 2.286775631500743,
+        "revenue_per_customer": 11049.531054977711,
+        "aov": 4831.926185834958,
+        "revenue_share_pct": 17.3845568881797
+      },
+      {
+        "customer_segment": "Unknown",
+        "customers": 51,
+        "orders": 51,
+        "revenue": 196676.55,
+        "orders_per_customer": 1.0,
+        "revenue_per_customer": 3856.4029411764704,
+        "aov": 3856.4029411764704,
+        "revenue_share_pct": 0.45978764376786474
+      }
+    ]
+  },
+  "discounts": {
+    "total": 5353685.2,
+    "pct_of_list": 11.123568966567575,
+    "festive_pct": 12.539034990201817,
+    "other_pct": 10.631847634535156
+  },
+  "rating_speed": [
+    {
+      "speed": "0-3 days",
+      "mean": 4.284863945578231,
+      "count": 2352
+    },
+    {
+      "speed": "4-6 days",
+      "mean": 3.9161290322580644,
+      "count": 1860
+    },
+    {
+      "speed": "7+ days",
+      "mean": 3.5565418757236587,
+      "count": 2591
+    }
+  ],
+  "insights": [
+    {
+      "title": "One category drives most of the revenue",
+      "observation": "Electronics is the top category with ₹2.76 Cr (64.5% of revenue) while representing 17.0% of units. The top three categories bring 87.6% of revenue.",
+      "recommendation": "Protect stock availability and delivery quality in Electronics; use cross-sell offers to lift the smaller categories.",
+      "id": 1
+    },
+    {
+      "title": "A few products carry the sales",
+      "observation": "Air 14 Student Laptop is the best product by revenue (₹52.78 L, 12.3% of total). The top 10 products together account for 62.8% of revenue, and Stretch Leggings Pack of 2 leads on volume with 652 units.",
+      "recommendation": "Keep the top-10 list in a weekly stock and pricing review; a stock-out here hurts revenue far more than elsewhere.",
+      "id": 2
+    },
+    {
+      "title": "Sales are strongly seasonal",
+      "observation": "October is the peak month at ₹55.94 L, against ₹24.54 L in April. October and November together deliver 25.4% of annual revenue (an even spread would give 16.7%).",
+      "recommendation": "Plan inventory, delivery capacity and ad budget before October, and use the quieter months for retention campaigns.",
+      "id": 3
+    },
+    {
+      "title": "Demand grew through the year",
+      "observation": "Orders placed rose from 5,473 in January-June to 8,252 in July-December (+50.8%). Revenue shows the same direction (₹1.74 Cr to ₹2.53 Cr), although December revenue is understated because orders from 26 December are still being delivered.",
+      "recommendation": "Use order counts (not delivered revenue) when judging the latest weeks; re-check December once deliveries are complete.",
+      "id": 4
+    },
+    {
+      "title": "A noticeable share of ordered value never becomes revenue",
+      "observation": "Only 87.4% of the value ordered was realised. Cancellations removed ₹24.86 L (5.4% of orders) and returns ₹26.34 L (5.5% of orders).",
+      "recommendation": "Track cancellation and return reasons; even a one-point drop in either rate recovers revenue without any extra marketing.",
+      "id": 5
+    },
+    {
+      "title": "Cash-on-delivery orders are cancelled more often",
+      "observation": "9.3% of cash-on-delivery orders are cancelled, compared with 4.6% of prepaid orders.",
+      "recommendation": "Offer a small prepaid incentive and add an order-confirmation call or OTP for high-value COD orders.",
+      "id": 6
+    },
+    {
+      "title": "Sales are concentrated in a handful of cities",
+      "observation": "Bengaluru is the largest city (₹46.96 L, 11.0% of revenue) and the top five cities generate 42.1% of revenue. South is the strongest region (30.0%) and Central the weakest (7.5%). Among cities with 100+ orders, Bhopal has the highest average order value (₹4,704).",
+      "recommendation": "Keep delivery promises strong in the top cities and test targeted campaigns in the Central region before spending broadly.",
+      "id": 7
+    },
+    {
+      "title": "Repeat customers punch above their weight",
+      "observation": "40.8% of customers bought at least twice, yet they produce 67.1% of revenue and 66.5% of orders. Customers who return do so after a median of 61 days.",
+      "recommendation": "Trigger a reminder or loyalty offer about 61 days after a first purchase; converting one-time buyers is cheaper than finding new ones.",
+      "id": 8
+    },
+    {
+      "title": "Revenue is skewed towards top customers",
+      "observation": "The top 10% of customers (676 people) account for 54.7% of revenue and the top 20% for 71.8% (Gini coefficient 0.66).",
+      "recommendation": "Create a VIP programme with early access to sales and priority delivery to protect this group.",
+      "id": 9
+    },
+    {
+      "title": "Higher loyalty tiers spend much more",
+      "observation": "A Platinum customer brings ₹11,050 on average and places 2.29 orders, compared with ₹4,825 and 1.61 orders for a Standard customer.",
+      "recommendation": "Make the path from Silver to Gold clear (for example spend-based rewards) because tier progress goes with higher spending.",
+      "id": 10
+    },
+    {
+      "title": "Faster delivery goes with better ratings",
+      "observation": "Orders delivered within 3 days average 4.28 stars against 3.56 for deliveries taking 7+ days (correlation between delivery days and rating: -0.35). This shows an association, not proof of cause.",
+      "recommendation": "Prioritise carrier performance in slow lanes and offer Express as an upgrade where Standard takes a week.",
+      "id": 11
+    },
+    {
+      "title": "Discounts are a significant cost, deepest in the sale season",
+      "observation": "Discounts on completed sales total ₹53.54 L (11.1% of list value). The average discount depth is 12.5% in October-November versus 10.6% in other months.",
+      "recommendation": "Compare discount depth with the extra units it brings, and keep the deepest offers for slow-moving or high-margin items.",
+      "id": 12
+    }
+  ],
+  "charts": [
+    "01_revenue_by_category_bar.png",
+    "02_top10_products_by_revenue.png",
+    "03_top10_products_by_units.png",
+    "04_city_wise_revenue_bar.png",
+    "05_region_wise_revenue_bar.png",
+    "06_monthly_revenue_trend_line.png",
+    "07_monthly_revenue_and_aov.png",
+    "08_category_revenue_by_month_line.png",
+    "09_payment_mode_share_pie.png",
+    "10_delivery_status_bar.png",
+    "11_cancel_return_by_payment.png",
+    "12_customers_by_order_count.png",
+    "13_repeat_vs_onetime_customers.png",
+    "14_customer_revenue_pareto.png",
+    "15_customer_segment_analysis.png",
+    "16_age_group_category_heatmap.png",
+    "17_orders_by_weekday.png",
+    "18_rating_by_delivery_time.png",
+    "19_sales_kpi_summary.png",
+    "dashboard_mockup.png (outputs/dashboard)"
+  ],
+  "meta": {
+    "generated_with": "Python, Pandas, NumPy, Matplotlib, Seaborn",
+    "period": "2025-01-01 to 2025-12-31",
+    "dataset_type": "synthetic",
+    "peak_month": "October",
+    "low_month": "April",
+    "festive_share": 25.371920912856353,
+    "weekend_lift": 16.670926072208548,
+    "h1_orders": 5473,
+    "h2_orders": 8252,
+    "top5_city_share": 42.1197063307155,
+    "top3_category_share": 87.61603482878155,
+    "top10_product_share": 62.79675911259785,
+    "cod_cancel_rate": 9.253246753246753,
+    "prepaid_cancel_rate": 4.581673306772909,
+    "top_city": "Bengaluru",
+    "top_region": "South",
+    "low_region": "Central",
+    "discount_total_pct": 11.123568966567575
+  }
+}
